@@ -1,0 +1,10 @@
+app:
+  name: GeoCall Locator
+  version: 1.0.0
+
+defaults:
+  language: en
+  validate_number: true
+
+output:
+  format: pretty   # pretty | json
